@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chloe Franchesca Yantis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0a0a;
+      color: #eaeaea;
+    }
+
+    h1, h2 {
+      color: #b6ff00;
+      margin-bottom: 10px;
+    }
+
+    section {
+      padding: 60px 10%;
+      border-bottom: 1px solid #222;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: url('hero.jpg') center/cover no-repeat;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      line-height: 1;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      letter-spacing: 2px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      border: 1px solid #222;
+    }
+
+    .contact {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #b6ff00;
+      color: #000;
+      padding: 5px 10px;
+      margin: 5px;
+      font-size: 0.8rem;
+    }
+
+    @media(max-width: 800px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>CHLOE<br>FRANCHESCA<br>YANTIS</h1>
+  <div class="subtitle">
+    BOOKING AGENT · EVENT PRODUCER · ARTIST MANAGEMENT
+  </div>
+</section>
+
+<!-- ABOUT / CONTACT -->
+<section>
+  <h2>CONTACT</h2>
+  <div class="contact">
+    📧 artistmgmt.cfy@gmail.com <br>
+    📍 Oakland, CA <br>
+    📞 +1 (619) 746-5268
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <h2>EXPERIENCE</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>BPitch Control</h3>
+      <p><strong>Booking Assistant (2024–2025)</strong></p>
+      <p>
+        Managed international bookings, tours, contracts, and artist logistics.
+        Co-curated event series “We Are Not Alone” and led operations in absence of executive agent.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Lunchbox Candy</h3>
+      <p><strong>Executive Producer (2022–2025)</strong></p>
+      <p>
+        Produced large-scale queer events (2000+ guests), overseeing booking, logistics,
+        production teams, and budgeting.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Badehaus Berlin</h3>
+      <p><strong>Club Manager (2021–2022)</strong></p>
+      <p>
+        Led a 40-person team, managed operations, finances, and artist relations for a 1000-capacity venue.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Aeden / Re:MISE</h3>
+      <p><strong>Night Management</strong></p>
+      <p>
+        Oversaw event logistics, artist coordination, and technical production
+        for large-scale nightlife events.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>SKILLS</h2>
+
+  <div>
+    <span class="tag">Artist Booking</span>
+    <span class="tag">Event Production</span>
+    <span class="tag">Tour Management</span>
+    <span class="tag">Creative Direction</span>
+    <span class="tag">Graphic Design</span>
+    <span class="tag">Photography</span>
+    <span class="tag">Adobe Suite</span>
+    <span class="tag">Mailchimp</span>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section>
+  <h2>EDUCATION</h2>
+  <p>
+    BFA – University of California, Santa Cruz <br>
+    Highest Honors · Irwin Scholar
+  </p>
+</section>
+
+<!-- LANGUAGES -->
+<section>
+  <h2>LANGUAGES</h2>
+  <p>
+    English (Native) · German (Advanced) · French (Intermediate) · Spanish (Basic)
+  </p>
+</section>
+
+</body>
+</html>
